@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { publicAsset } from '../utils/publicAsset';
 
 export function useCanvasSequence(frameCount: number) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -27,7 +28,7 @@ export function useCanvasSequence(frameCount: number) {
 
     const loadFrame = (index: number) => {
       const image = new Image();
-      image.src = `/assets/hero/ezgif-frame-${String(index + 1).padStart(3, '0')}.webp`;
+      image.src = publicAsset(`/assets/hero/ezgif-frame-${String(index + 1).padStart(3, '0')}.webp`);
       image.onload = () => {
         if (index === 0) { setLoaded(true); draw(0); }
       };

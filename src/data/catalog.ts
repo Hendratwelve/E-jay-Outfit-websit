@@ -1,6 +1,7 @@
 import type { Product } from '../types/catalog';
+import { publicAsset } from '../utils/publicAsset';
 
-export const catalog: Product[] = [
+const catalogData: Product[] = [
   { id: 'sen-royal', name: 'Royal Navy Senator Set', collection: 'Plain Senator', engine: 'tailored', price: 65000, fabric: 'Italian Cashmere Blend', image: '/assets/products/Screenshot_20261224-162848.png', hoverImage: '/assets/products/Screenshot_20261224-163507.png', description: 'A crisp two-piece set with a stiffened collar and concealed placket.', colors: ['Royal Navy', 'Charcoal', 'Ivory', 'Wine', 'Forest Green'] },
   { id: 'sen-charcoal', name: 'Charcoal Short-Sleeve Senator', collection: 'Plain Senator', engine: 'tailored', price: 58000, fabric: '280GSM Breathable Blend', image: '/assets/products/Screenshot_20261224-163136.png', hoverImage: '/assets/products/Screenshot_20261224-163527.png', description: 'Relaxed summer tailoring with minimalist chest embroidery.', colors: ['Charcoal', 'Ivory', 'Wine'] },
   { id: 'ankara-men', name: 'Men’s Ankara Accent Senator', collection: 'Ankara Ready-to-Wear', engine: 'tailored', price: 72000, fabric: '100% Cotton Ankara', image: '/assets/products/c87e7178630657c32eb14846b97cb430.jpg', hoverImage: '/assets/products/Screenshot_20261224-163533.png', description: 'Structured senator tailoring with vibrant cotton-print accents.' },
@@ -33,3 +34,9 @@ export const catalog: Product[] = [
   { id: 'shirt-teal-alt', name: 'Teal Ankara Accent Shirt', collection: 'Unisex Street-Native', engine: 'tailored', price: 35000, fabric: 'Cotton Twill', image: '/assets/products/Screenshot_20261224-163605.png', hoverImage: '/assets/products/Screenshot_20261224-163600.png', description: 'A teal native shirt with subtle Ankara accent work.' },
   { id: 'shirt-navy-alt', name: 'Navy Geometric Native Shirt', collection: 'Unisex Street-Native', engine: 'tailored', price: 35000, fabric: 'Premium Cotton Blend', image: '/assets/products/Screenshot_20261224-163541.png', hoverImage: '/assets/products/Screenshot_20261224-163328.png', description: 'A geometric native shirt for relaxed formal styling.' },
 ];
+
+export const catalog: Product[] = catalogData.map((product) => ({
+  ...product,
+  image: publicAsset(product.image),
+  hoverImage: publicAsset(product.hoverImage),
+}));
