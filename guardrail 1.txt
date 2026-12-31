@@ -1,0 +1,7 @@
+important instruction for the website
+Ensure you ask questions before taking out any action on the website 
+Ensure that the code is readable and understandable by a junior developer 
+Build in such a way the when changes occurs in a section it does not affect other sections
+install graphify-lab for mapping the codebase
+use images from the asset folder
+use the images from the scoll animation folder for the scoll container 

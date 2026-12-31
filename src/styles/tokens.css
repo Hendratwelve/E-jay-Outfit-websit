@@ -1,0 +1,11 @@
+:root {
+  --silk: #faf8f5;
+  --obsidian: #121212;
+  --travertine: #eae4da;
+  --brass: #b89146;
+  --ink-muted: #69645d;
+  --hairline: rgba(18, 18, 18, 0.16);
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Plus Jakarta Sans', Arial, sans-serif;
+  --container: 1320px;
+}
